@@ -8,18 +8,18 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I build intelligent systems, scalable web applications, and developer tools with a focus on AI-integrated experiences.
 
-- 🔭 Currently working on **LLM-powered solutions** and **AI-integrated design tools**
-- 🌱 Exploring **advanced RAG architectures** and **multimodal AI systems**
-- 💬 Ask me about **React, Python, FastAPI, LLMs, Three.js, TensorFlow**
-- 📫 Reach me at **[LinkedIn](https://www.linkedin.com/in/buhamizo-elijah-763104258)**
+- Currently working on **LLM-powered solutions** and **AI-integrated design tools**
+- Exploring **advanced RAG architectures** and **multimodal AI systems**
+- Ask me about **React, Python, FastAPI, LLMs, Three.js, TensorFlow**
+- Reach me at **[LinkedIn](https://www.linkedin.com/in/buhamizo-elijah-763104258)**
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -48,7 +48,7 @@ I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I bu
 
 ---
 
-## 📈 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -63,7 +63,7 @@ I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I bu
 
 ---
 
-## 🏗 Featured Projects
+##  Featured Projects
 
 ### [kimi-figma-plugin](https://github.com/buhamzok/kimi-figma-plugin)
 > AI-powered Figma plugin using LLM streaming via Next.js. Enables real-time AI completions inside Figma design workflows with secure API handling and a modern React iframe UI.
@@ -87,7 +87,7 @@ I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I bu
 
 ---
 
-## 🏆 Certifications
+##  Certifications
 
 <p>
   <a href="https://www.credly.com/badges/3de9024b-6d24-4e1b-bb61-ffa25b5db57a/public_url">
@@ -97,7 +97,7 @@ I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I bu
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <div align="center">
 
