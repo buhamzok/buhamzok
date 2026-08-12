@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Elijah Buhamizo
+# Hi there, I'm Elijah Buhamizo
 
 <div align="center">
 
