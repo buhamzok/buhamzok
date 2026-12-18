@@ -10,7 +10,7 @@
 
 ##  About Me
 
-I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I build intelligent systems, scalable web applications, and developer tools with a focus on AI-integrated experiences.
+I'm a full-stack developer and AI/ML engineer based in **Kampala, Uganda**. I build intelligent systems, scalable web applications, and developer tools with a focus on AI-integrated experiences. Currently serving as the Deputy Minister of ICT research and innovation(29th UCU Guild government)
 
 - Currently working on **LLM-powered solutions** and **AI-integrated design tools**
 - Exploring **advanced RAG architectures** and **multimodal AI systems**
